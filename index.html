@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> AI Career</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+</head>
+<body>
+    <header class="glass-nav">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <i class="fas fa-brain"></i>
+                    <a href="#"><span>AI Career</span></a>
+                    
+                </div>
+                
+                <div class="hamburger" id="hamburger">
+                    <div class="line"></div>
+                    <div class="line"></div>
+                    <div class="line"></div>
+                </div>
+                
+                <nav class="nav-menu" id="navMenu">
+                    <ul>
+                        <li><a href="#home" class="nav-link"><i class="fas fa-home"></i> Нүүр</a></li>
+                        <li><a href="#chatbot" class="nav-link"><i class="fas fa-robot"></i>Чат бот</a></li>
+                        <li><a href="#professions" class="nav-link"><i class="fas fa-briefcase"></i> Мэргэжлүүд</a></li>
+                        <li><a href="#about" class="nav-link"><i class="fas fa-info-circle"></i> Бидний тухай</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="section home-section">
+            <div class="container">
+                <div class="home-content animate__animated animate__fadeInUp">
+                    <div class="hero-text">
+                        <h1 class="hero-title">
+                            <span class="gradient-text">Сурагчдад</span> зориулсан
+                            <span>мэргэжил</span> сонголт
+                            <!-- <span class="gradient-text">Хиймэл оюун ухааны тусламжтайгаар 
+                           зөв мэргэжил</span> сонгох -->
+                        </h1>
+                        
+                        <p class="hero-subtitle">
+                            Таны сонирхол, чадварт тохирох мэргэжлийг чат бот систем таньж, 
+                            дэлгэрэнгүй зөвлөгөө өгнө
+                        </p>
+                        
+                        <div class="cta-buttons">
+                            <button id="startBtn" class="btn-primary btn-gradient">
+                                <i class="fas fa-play-circle"></i> Чат бот
+                            </button>
+                            <a href="#professions" class="btn-secondary">
+                                <i class="fas fa-eye"></i> Мэргэжлүүд
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="hero-stats">
+                        <div class="stats-grid">
+                           <div class="stat-card">
+                            <div class="stat-icon">
+                            <i class="fas fa-users"></i>
+                             </div>
+                                  <div class="stat-content">
+                                 <h3 class="counter" data-target="523">0</h3>
+                             <p>Хэрэглэгч</p>
+                          </div>
+                        </div>
+                            <div class="stat-card">
+                                <div class="stat-icon">
+                                    <i class="fas fa-graduation-cap"></i>
+                                </div>
+                                <div class="stat-content">
+                                    <h3>35+</h3>
+                                    <p>Мэргэжил</p>
+                                </div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-icon">
+                                    <i class="fas fa-chart-line"></i>
+                                </div>
+                                <div class="stat-content">
+                                    <h3>95%</h3>
+                                    <p>Нарийвчлал</p>
+                                </div>
+                            </div>
+
+                            <div class="stat-card">
+                                <div class="stat-icon">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <div class="stat-content">
+                                    <h3>5 мин</h3>
+                                    <p>Шийдвэр гаргах</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="chatbot" class="section chatbot-section">
+            <div class="container">
+                <div class="section-header">
+                    <!-- <h2 class="section-title animate__animated animate__fadeInDown">
+                        <i class="fas fa-comments"></i> AI Мэргэжил Зөвлөгч
+                    </h2> -->
+                    <p class="section-subtitle">
+                        Өөрийн сонирхол, чадвараа дурдаад, Чат бот танд тохирох мэргэжлийг олохыг тусална
+                    </p>
+                </div>
+                
+                <div class="chat-container">
+                    <div class="chat-main">
+                        <div class="chat-window glass">
+                            <div class="chat-header">
+                                <div class="chat-profile">
+                                    <div class="ai-avatar">
+                                        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=AI&backgroundColor=6366f1" alt="AI Avatar">
+                                    </div>
+                                    <div class="chat-info">
+                                        <h3>Чат бот</h3>
+                                        <div class="chat-status">
+                                            <span class="status-indicator online"></span>
+                                            <span>Онлайн - асууж болно</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="chat-actions">
+                                    <button class="chat-action-btn" id="clearChat" title="Хэлэлцүүлэг цэвэрлэх">
+                                        <i class="fas fa-trash-alt"></i>
+                                    </button>
+                                    <button class="chat-action-btn" id="suggestQuestions" title="Асуултууд санал болгох">
+                                        <i class="fas fa-lightbulb"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <div class="chat-messages" id="chatMessages">
+                                <div class="message ai-message animate__animated animate__fadeIn">
+                                    <div class="message-content">
+                                        <div class="message-avatar">
+                                            <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=AI&backgroundColor=6366f1" alt="AI">
+                                        </div>
+                                        <div class="message-bubble">
+                                            <div class="message-sender">AI Зөвлөгч</div>
+                                            <div class="message-text">
+                                                Сайн байна уу! 🎯 Би танд тохирох мэргэжлийг олоход туслах AI зөвлөгч юм.
+                                                <br><br>
+                                                Та дараах зүйлсийн талаар надад хэлээрэй:
+                                                <br>
+                                                ✅ Таны сонирхол, хобби
+                                                ✅ Таны давуу чадвар, авьяас
+                                                ✅ Таны дуртай хичээл, сэдэв
+                                                ✅ Ирээдүйд ямар ажил хиймээр байгаагаа
+                                                <br><br>
+                                                Эсвэл "Надад туслаач" товчийг дарж жишээ асуултуудыг үзээрэй!
+                                            </div>
+                                            <div class="message-time">Саяхан</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="quick-suggestions" id="quickSuggestions">
+                                <button class="quick-suggestion-btn" data-text="Би компьютерийн технологи сонирхдог">
+                                    <i class="fas fa-laptop-code"></i> Технологи
+                                </button>
+                                <button class="quick-suggestion-btn" data-text="Би хүмүүстэй харилцах дуртай">
+                                    <i class="fas fa-users"></i> Хүмүүстэй ажиллах
+                                </button>
+                                <button class="quick-suggestion-btn" data-text="Би уран бүтээлч сэтгэлгээтэй">
+                                    <i class="fas fa-paint-brush"></i> Уран бүтээл
+                                </button>
+                                <button class="quick-suggestion-btn" data-text="Би тоо, математик дуртай">
+                                    <i class="fas fa-calculator"></i> Тоо, математик
+                                </button>
+                            </div>
+                            
+                            <div class="chat-input-container">
+                                <div class="input-wrapper">
+                                    <div class="input-group">
+                                        <input type="text" id="userInput" 
+                                               placeholder="Энд бичнэ үү... Жишээ нь: Би зураг зурах дуртай, математик дээр сайн..." 
+                                               autocomplete="off">
+                                        <button id="sendBtn" class="btn-send">
+                                            <i class="fas fa-paper-plane"></i>
+                                            <span>Илгээх</span>
+                                        </button>
+                                    </div>
+                                    <div class="input-footer">
+                                        <div class="input-hint">
+                                            <i class="fas fa-info-circle"></i> 
+                                            <span>Enter дарж эсвэл илгээх товчийг дарна уу</span>
+                                        </div>
+                                        <button class="btn-microphone" id="voiceBtn" title="Дуугаар оруулах">
+                                            <i class="fas fa-microphone"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="chat-sidebar">
+                        <div class="sidebar-card glass">
+                            <h3><i class="fas fa-magic"></i> AI Хэрхэн Ажиллад</h3>
+                            <p>Би таны оруулсан текстээс сонирхол, чадварыг ойлгож, дараах байдлаар шинжилнэ:</p>
+                            
+                            <div class="analysis-steps">
+                                <div class="step">
+                                    <div class="step-number">1</div>
+                                    <div class="step-content">
+                                        <h4>Текст шинжилгээ</h4>
+                                        <p>Түлхүүр үгс, үг хэллэгийг олж илрүүлнэ</p>
+                                    </div>
+                                </div>
+                                <div class="step">
+                                    <div class="step-number">2</div>
+                                    <div class="step-content">
+                                        <h4>Сонирхлын төлөв</h4>
+                                        <p>Хүний төрх, зан чанарын шинж чанаруудыг тодорхойлно</p>
+                                    </div>
+                                </div>
+                                <div class="step">
+                                    <div class="step-number">3</div>
+                                    <div class="step-content">
+                                        <h4>Тохирох мэргэжил</h4>
+                                        <p>35+ мэргэжлийн сангаас хамгийн тохиромжтойг санал болгоно</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="sidebar-card glass">
+                            <h3><i class="fas fa-lightbulb"></i> Зөвлөгөө</h3>
+                            <p>Илүү үнэн зөв зөвлөгөө авахын тулд:</p>
+                            <ul class="tips-list">
+                                <li><i class="fas fa-check-circle"></i> Өөрийн бодит сонирхлоо дурдаарай</li>
+                                <li><i class="fas fa-check-circle"></i> Таны давуу талуудыг бичээрэй</li>
+                                <li><i class="fas fa-check-circle"></i> Таны дургүй зүйлсийг мөн дурдаарай</li>
+                                <li><i class="fas fa-check-circle"></i> Хэдэн өөр чиглэлийн талаар ярилцаарай</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="chat-examples">
+                    <h3><i class="fas fa-comment-dots"></i> Жишээ хэлэлцүүлэг</h3>
+                    <div class="examples-grid">
+                        <div class="example-card" data-example="1">
+                            <div class="example-query">
+                                <strong>Хэрэглэгч:</strong> "Би компьютерийн тоглоом тоглох дуртай, програм бичих сонирхолтой байна. Мөн математик дээр сайн."
+                            </div>
+                            <div class="example-response">
+                                <strong>AI:</strong> "Таны сонирхолд програмчлал, математик, логик сэтгэлгээ орно. Таны хувьд Программист, Game Developer эсвэл Data Scientist мэргэжлүүд тохирох байх..."
+                            </div>
+                        </div>
+                        <div class="example-card" data-example="2">
+                            <div class="example-query">
+                                <strong>Хэрэглэгч:</strong> "Би хүмүүстэй ярилцах дуртай, тэдэнд туслах дуртай. Сэтгэл зүйн уншиж, бие хүний эрүүл мэнд сонирхдог."
+                            </div>
+                            <div class="example-response">
+                                <strong>AI:</strong> "Та хүмүүст туслах, харилцах чадвартай. Сэтгэл зүйч, Сувилагч, Эмч эсвэл HR мэргэжилтэн болох нь танд тохирох..."
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="professions" class="section professions-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Мэргэжлийн Сан</h2>
+                    <p class="section-subtitle">35+ өөр мэргэжлийн талаарх дэлгэрэнгүй мэдээлэл</p>
+                </div>
+                
+                <div class="profession-filter">
+                    <div class="filter-group">
+                        <button class="filter-btn active" data-category="all">
+                            <i class="fas fa-layer-group"></i> Бүгд
+                        </button>
+                        <button class="filter-btn" data-category="tech">
+                            <i class="fas fa-laptop-code"></i> Технологи
+                        </button>
+                        <button class="filter-btn" data-category="design">
+                            <i class="fas fa-paint-brush"></i> Дизайн
+                        </button>
+                        <button class="filter-btn" data-category="business">
+                            <i class="fas fa-chart-line"></i> Бизнес
+                        </button>
+                        <button class="filter-btn" data-category="science">
+                            <i class="fas fa-flask"></i> Шинжлэх ухаан
+                        </button>
+                        <button class="filter-btn" data-category="health">
+                            <i class="fas fa-heartbeat"></i> Эрүүл мэнд
+                        </button>
+                        <button class="filter-btn" data-category="education">
+                            <i class="fas fa-graduation-cap"></i> Боловсрол
+                        </button>
+                    </div>
+                    
+                    <div class="search-box">
+                        <i class="fas fa-search"></i>
+                        <input type="text" id="professionSearch" placeholder="Мэргэжлээр хайх...">
+                    </div>
+                </div>
+                
+                <div class="profession-cards" id="professionCards">
+                </div>
+                
+                <div class="section-footer">
+                    <p class="highlight-text">
+                        <i class="fas fa-star"></i> 
+                        Чат бот систем нь дээрх мэргэжлүүдийн дундаас таны сонирхол, чадварт хамгийн тохирохыг санал болгоно
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section about-section">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-text">
+                        <h2 class="section-title">Бидний тухай</h2>
+                        <p>
+                            Энэхүү вебсайт нь Ерөнхий боловсролын ахлах ангийн сурагчдад хамгийн их тулгамддаг асуудал болох ирээдүйн мэргэжлээ зөв, оновчтой сонгоход тодорхой
+                             хэмжээгээр туслахаас гадна, цаг хугацаагаа хэмнэж нэгдсэн нэг мэдээллийг нэг вебсайтаас авах боломжтой. Л.Тулгатөгөлдөр миний бие
+                             нийгэмд байгаа асуудлыг шинэ санаа гарган шийдэхийн тулд хийсэн болно.
+                             
+                        </p>
+                        
+                        <div class="features">
+                            <!-- <div class="feature">
+                                <div class="feature-icon">
+                                    <i class="fas fa-robot"></i>
+                                </div>
+                                <div class="feature-content">
+                                    <h3></h3>
+                                    <p></p>
+                                </div>
+                            </div> -->
+                            <div class="feature">
+                                <div class="feature-icon">
+                                    <i class="fas fa-database"></i>
+                                </div>
+                                <div class="feature-content">
+                                    <h3>Өргөн Сан</h3>
+                                    <p>35+ мэргэжлийн дэлгэрэнгүй мэдээлэл, сургалтын чиглэл</p>
+                                </div>
+                            </div>
+                            <div class="feature">
+                                <div class="feature-icon">
+                                    <i class="fas fa-user-friends"></i>
+                                </div>
+                                <div class="feature-content">
+                                    <h3>Хувь хүнд чиглэсэн</h3>
+                                    <p>Хувь хүний онцлогт тохирсон зөвлөмж</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-brain"></i>
+                            <p>Л.Тулгатөгөлдөр</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="glass-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-brain"></i>
+                        <div>
+                            <h3>Хиймэл оюун ухаан</h3>
+                            <p>Мэргэжил сонголтын хамгийн дэвшилтэт платформ</p>
+                        </div>
+                    </div>
+                    <p class="footer-description">
+                        Монголын залууст мэргэжлээ зөв сонгоход туслах чат бот технологийн шийдэл
+                    </p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/share/1BVcoj9k4R/?mibextid=wwXIfr" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Холбоос</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home"><i class="fas fa-chevron-right"></i> Нүүр</a></li>
+                        <li><a href="#chatbot"><i class="fas fa-chevron-right"></i> Чат бот</a></li>
+                        <li><a href="#professions"><i class="fas fa-chevron-right"></i> Мэргэжлүүд</a></li>
+                        <li><a href="#about"><i class="fas fa-chevron-right"></i> Бидний тухай</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Холбогдох</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-envelope"></i>tulgaalhagvaa007@gmail.com</li>
+                        <li><i class="fas fa-phone"></i> +976 9520-8941</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Эрдэнэт хот, Монгол</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Мэргэжлүүд</h4>
+                    <div class="profession-tags">
+                        <span class="tag">Технологи</span>
+                        <span class="tag">Эрүүл мэнд</span>
+                        <span class="tag">Бизнес</span>
+                        <span class="tag">Боловсрол</span>
+                        <span class="tag">Дизайн</span>
+                        <span class="tag">Шинжлэх ухаан</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- <div class="footer-bottom">
+                <p>&copy; 2023 AI Career. Бүх эрх хуулиар хамгаалагдсан.</p>
+                <div class="footer-links">
+                    <a href="#">Нууцлалын бодлого</a>
+                    <a href="#">Үйлчилгээний нөхцөл</a>
+                </div>
+            </div> -->
+        </div>
+    </footer>
+
+    <div id="professionModal" class="modal">
+        <div class="modal-content glass">
+            <div class="modal-header">
+                <h2 id="modalTitle">Мэргэжлийн дэлгэрэнгүй</h2>
+                <button class="modal-close" id="modalClose">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="modal-icon" id="modalIcon">
+                    <i class="fas fa-user-tie"></i>
+                </div>
+                <div class="modal-info">
+                    <div class="info-row">
+                        <h3><i class="fas fa-file-alt"></i> Тайлбар</h3>
+                        <p id="modalDescription"></p>
+                    </div>
+                    <div class="info-row">
+                        <h3><i class="fas fa-check-circle"></i> Тохиромжтой хүмүүс</h3>
+                        <p id="modalWhyFit"></p>
+                    </div>
+                    <div class="info-grid">
+                        <div class="info-item">
+                            <h4><i class="fas fa-money-bill-wave"></i> Цалин</h4>
+                            <p id="modalSalary"></p>
+                        </div>
+                        <div class="info-item">
+                            <h4><i class="fas fa-graduation-cap"></i> Боловсрол</h4>
+                            <p id="modalEducation"></p>
+                        </div>
+                        <div class="info-item">
+                            <h4><i class="fas fa-tools"></i> Ур чадвар</h4>
+                            <p id="modalSkills"></p>
+                        </div>
+                        <div class="info-item">
+                            <h4><i class="fas fa-chart-line"></i> Ирээдүйн хандлага</h4>
+                            <p id="modalTrend"></p>
+                        </div>
+                    </div>
+                    <div class="info-row">
+                        <h3><i class="fas fa-key"></i> Түлхүүр үгс</h3>
+                        <div class="keywords-container" id="modalKeywords">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn-secondary" id="modalCloseBtn">Хаах</button>
+                <button class="btn-primary" id="modalChatBtn">
+                    <i class="fas fa-comment"></i> Энэ талаар AI-аас асуух
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
